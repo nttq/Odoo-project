@@ -1,0 +1,21 @@
+
+# Môi trường ảo
+.venv/
+venv/
+env/
+
+# Python rác
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Odoo logs và data
+*.log
+odoo.conf
+data/
+filestore/
+sessions/
+
+# IDE rác
+.vscode/
+.idea/
