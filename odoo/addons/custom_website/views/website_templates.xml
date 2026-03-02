@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Giao diện Trang chủ (Homepage) -->
+    <template id="custom_homepage_content" inherit_id="website.homepage">
+        <xpath expr="//div[@id='wrap']" position="replace">
+            <div id="wrap" class="oe_structure">
+                <section class="s_cover parallax s_parallax_is_fixed o_cc o_cc5 pt232 pb232" data-scroll-background-ratio="1" data-snippet="s_cover">
+                    <span class="s_parallax_bg oe_img_bg" style="background-image: url('/custom_website/static/img/background.jpg'); background-position: 50% 75%;"/>
+                    <div class="o_we_bg_filter bg-black-50"/>
+                    <div class="container s_allow_columns text-center">
+                        <h1 class="display-3">Mỗi ngày một chút yêu thương dành cho làn da.</h1>
+                        <p class="lead">Chúng tôi chuyên cung cấp mỹ phẩm chính hãng, cập nhật xu hướng mới nhất với mức giá hợp lý.<br/> Từ skincare đến makeup, tất cả đều được chọn lọc kỹ càng để mang đến trải nghiệm tốt nhất cho bạn.</p>
+                        <p>Theo đuổi phong cách nào cũng được – miễn là bạn cảm thấy tự tin!</p>
+                    </div>
+                </section>
+                <!-- Các section khác (Text Image, Numbers, v.v. - Bạn có thể copy thêm từ giao diện vào đây) -->
+            </div>
+        </xpath>
+    </template>
+
+    <!-- Giao diện Chân trang (Footer) -->
+    <template id="custom_footer_links" inherit_id="website.footer_custom">
+        <xpath expr="//div[@id='footer']//div[contains(@class, 'col-lg-2')]" position="replace">
+            <div class="col-lg-2 pt24 pb24">
+                <h5>Useful Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="/">Trang chủ</a></li>
+                    <li><a href="/about-us">Giới thiệu</a></li>
+                    <li><a href="/shop">Sản phẩm</a></li>
+                    <li><a href="/contactus">Liên hệ</a></li>
+                </ul>
+            </div>
+        </xpath>
+    </template>
+</odoo>
